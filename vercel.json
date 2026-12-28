@@ -1,3 +1,8 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/cmts", "destination": "/hardware", "permanent": true },
+    { "source": "/CMTS%20Sales", "destination": "/hardware", "permanent": true },
+    { "source": "/Software", "destination": "/software", "permanent": true }
+  ]
 }
